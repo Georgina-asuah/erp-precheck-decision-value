@@ -1,0 +1,13 @@
+# outputs of run_all.sh and the notebook
+out/
+# the event log and its CSV conversion (download from 4TU.ResearchData)
+data/
+*.xes
+*.xes.gz
+BPI_Challenge_2019*.csv
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/

@@ -1,0 +1,17 @@
+Cost regime,Comparison,Cells,Significantly cheaper,No significant difference,Significantly costlier
+uniform,GBM-object (Bayes) vs best tuned rule,24,1,22,1
+uniform,LR-object (Bayes) vs best tuned rule,24,0,24,0
+uniform,GBM-object (Bayes) vs expected-loss rule,24,1,22,1
+uniform,LR-object (Bayes) vs expected-loss rule,24,0,24,0
+uniform,Expected-loss rule vs best tuned rule,24,1,21,2
+uniform,GBM-object (Bayes) vs better of rule and no intervention (test fold),24,0,23,1
+uniform,"Object context vs flat features (GBM, Bayes)",24,8,16,0
+uniform,"Isotonic-calibrated vs uncalibrated (GBM-object, Bayes)",24,9,13,2
+value,GBM-object (Bayes) vs best tuned rule,24,18,6,0
+value,LR-object (Bayes) vs best tuned rule,24,17,7,0
+value,GBM-object (Bayes) vs expected-loss rule,24,8,16,0
+value,LR-object (Bayes) vs expected-loss rule,24,7,17,0
+value,Expected-loss rule vs best tuned rule,24,9,15,0
+value,GBM-object (Bayes) vs better of rule and no intervention (test fold),24,19,5,0
+value,"Object context vs flat features (GBM, Bayes)",24,23,1,0
+value,"Isotonic-calibrated vs uncalibrated (GBM-object, Bayes)",24,2,17,5

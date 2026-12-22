@@ -1,0 +1,149 @@
+{
+ "file": "BPI_Challenge_2019.xes",
+ "sha256": "af63bc687fc4152f2123b05c3af7772b37ef3fce2d3f67f812666c9e356baae7",
+ "raw_events": 1595923,
+ "unparseable_ts": 0,
+ "ts_min_raw": "1948-01-26 22:59:00",
+ "ts_max_raw": "2020-04-09 21:59:00",
+ "cases": 251734,
+ "activities": {
+  "Record Goods Receipt": 314097,
+  "Create Purchase Order Item": 251734,
+  "Record Invoice Receipt": 228760,
+  "Vendor creates invoice": 219919,
+  "Clear Invoice": 194393,
+  "Record Service Entry Sheet": 164975,
+  "Remove Payment Block": 57136,
+  "Create Purchase Requisition Item": 46592,
+  "Receive Order Confirmation": 32065,
+  "Change Quantity": 21449,
+  "Change Price": 12423,
+  "Delete Purchase Order Item": 8875,
+  "Change Approval for Purchase Order": 7541,
+  "Cancel Invoice Receipt": 7096,
+  "Vendor creates debit memo": 6255,
+  "Change Delivery Indicator": 3289,
+  "Cancel Goods Receipt": 3096,
+  "SRM: In Transfer to Execution Syst.": 1765,
+  "SRM: Created": 1628,
+  "SRM: Complete": 1628,
+  "SRM: Awaiting Approval": 1628,
+  "SRM: Document Completed": 1628,
+  "SRM: Ordered": 1628,
+  "Release Purchase Order": 1610,
+  "SRM: Change was Transmitted": 1440,
+  "Reactivate Purchase Order Item": 543,
+  "Block Purchase Order Item": 514,
+  "Cancel Subsequent Invoice": 491,
+  "Release Purchase Requisition": 467,
+  "Change Storage Location": 415,
+  "Update Order Confirmation": 244,
+  "SRM: Deleted": 188,
+  "Record Subsequent Invoice": 167,
+  "Set Payment Block": 124,
+  "SRM: Transfer Failed (E.Sys.)": 45,
+  "Change Currency": 35,
+  "Change Final Invoice Indicator": 11,
+  "SRM: Transaction Completed": 8,
+  "Change payment term": 7,
+  "SRM: Incomplete": 6,
+  "SRM: Held": 6,
+  "Change Rejection Indicator": 2
+ },
+ "synthetic": false,
+ "outcome": "correction",
+ "log_end_used": "2019-01-17 12:31:09.360000",
+ "events_after_log_end": 1596,
+ "cases_with_decision_event": 251734,
+ "cases_outside_window_dropped": 0,
+ "lag_cdf_ref_cut": "2018-05-17 08:50:00",
+ "lag_cdf_ref_items": 33073,
+ "lag_cdf_F7_F30_F60": [
+  0.363441215323646,
+  0.6773447820343461,
+  0.9114927344782034
+ ],
+ "cases_censored_dropped": 43643,
+ "cases_final": 208091,
+ "positive_rate": 0.11973607700477196,
+ "positive_rate_price_qty": 0.10298859633525717,
+ "split_bounds": [
+  "2018-04-10 08:56:00",
+  "2018-08-01 07:42:00"
+ ],
+ "purged_cases": 64911,
+ "n_train": 72915,
+ "pos_rate_train": 0.13286703696084481,
+ "n_calib": 18230,
+ "pos_rate_calib": 0.10312671420735052,
+ "n_test": 52035,
+ "pos_rate_test": 0.12109157297972518,
+ "t0_range_train": [
+  "2018-01-01 02:42:00",
+  "2018-04-10 08:55:00"
+ ],
+ "t0_range_calib": [
+  "2018-04-10 08:56:00",
+  "2018-05-03 07:42:00"
+ ],
+ "t0_range_test": [
+  "2018-08-01 07:42:00",
+  "2018-10-19 12:18:00"
+ ],
+ "deployment_time_T": "2018-08-01 07:42:00",
+ "items_aug_oct_decided_before_T": 295,
+ "test_documents": 16302,
+ "test_vendors": 1171,
+ "share_documents_with_several_vendors": 0.0,
+ "bootstrap_B_base": 2000,
+ "bootstrap_B_grid": 1000,
+ "bootstrap_clusters": "vendor",
+ "main_model_selection": {
+  "selected": "GBM-object",
+  "calib_pr_auc_raw": {
+   "LR-flat": 0.2663331806549037,
+   "GBM-flat": 0.29910699566335724,
+   "LR-object": 0.35883197439602654,
+   "GBM-object": 0.4072110676350701
+  }
+ },
+ "grid_distinct_theta": {
+  "uniform": 19,
+  "value": 19
+ },
+ "grid_theta_max_saving_spread": 1.1102230246251565e-15,
+ "drift_origin_GBM-object": {
+  "first_origin": "2018-07-01 00:00:00",
+  "static_fit_labels_known_by": "2018-07-01 00:00:00",
+  "static_n_train": 53406,
+  "static_n_calib": 13370
+ },
+ "drift_origin_LR-object": {
+  "first_origin": "2018-07-01 00:00:00",
+  "static_fit_labels_known_by": "2018-07-01 00:00:00",
+  "static_n_train": 53406,
+  "static_n_calib": 13370
+ },
+ "runtime_sec": 91.3,
+ "config": {
+  "horizon_days": 90,
+  "base_c": 0.1,
+  "base_e": 0.5,
+  "c_grid": [
+   0.02,
+   0.05,
+   0.1,
+   0.2,
+   0.3,
+   0.5
+  ],
+  "e_grid": [
+   0.25,
+   0.5,
+   0.75,
+   1.0
+  ],
+  "bootstrap_B": 2000,
+  "main_model": "GBM-object"
+ }
+}

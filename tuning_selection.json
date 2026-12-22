@@ -1,0 +1,5 @@
+{
+ "PR-AUC (paper)": "GBM-object (default)",
+ "cost, uniform": "MLP-object (tuned)",
+ "cost, value": "GBM-object (default)"
+}

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "When Machine Learning Pays Off in ERP Procurement: Decomposing the Decision Value of Purchase-Order Pre-Checks (code)"
+type: software
+license: MIT
+authors:
+  - family-names: Asuah
+    given-names: Georgina
+    email: asuahgeorgina@inf.elte.hu
+    affiliation: "Department of Data Science and Engineering, Eötvös Loránd University"
+  - family-names: Orosz
+    given-names: Tamás
+    email: orosztamas@inf.elte.hu
+    affiliation: "Department of Data Science and Engineering, Eötvös Loránd University"
+    orcid: "https://orcid.org/0000-0003-0595-6522"
+  - family-names: Asuah
+    given-names: Evelyn Lamisi
+    email: evelyn.asuah@upsamail.edu.gh
+    affiliation: "Department of Business Administration, University of Professional Studies"
+    orcid: "https://orcid.org/0000-0002-4062-450X"
+keywords:
+  - cost-sensitive decision making
+  - process mining
+  - procurement
+  - ERP
+  - BPI Challenge 2019

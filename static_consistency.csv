@@ -1,0 +1,13 @@
+attribute,class,documents_items_on_several_days,share_single_value
+item_category,item,1565,0.8856230031948882
+item_type,item,1565,0.9584664536741214
+doc_type,header,1565,1.0
+doc_category,header,1565,1.0
+spend_area,item,1565,0.8958466453674121
+sub_spend_area,item,1565,0.7910543130990415
+spend_class,item,1565,0.9079872204472843
+company,header,1565,1.0
+source,header,1565,1.0
+gr_based_iv,item,1565,0.9003194888178914
+goods_receipt,item,1565,1.0
+vendor,header,1565,1.0

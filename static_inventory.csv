@@ -1,0 +1,12 @@
+attribute,class,levels
+item_category,item,4
+item_type,item,6
+doc_type,header,3
+doc_category,header,1
+spend_area,item,21
+sub_spend_area,item,134
+spend_class,item,4
+company,header,3
+source,header,1
+gr_based_iv,item,2
+goods_receipt,item,2

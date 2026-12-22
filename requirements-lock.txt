@@ -1,0 +1,10 @@
+# Versions with which every result in results/ was produced (Python 3.13.18, Linux, 2 CPU cores).
+# With --B 500 these versions reproduce the submitted results to within 0.001 per 1,000 items.
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.18.1
+lightgbm==4.7.0
+xgboost==3.4.1
+catboost==1.2.10
+matplotlib==3.11.2

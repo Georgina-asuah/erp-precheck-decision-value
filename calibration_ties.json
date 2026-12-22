@@ -1,0 +1,12 @@
+{
+ "model":"GBM-object",
+ "distinct_calibrated_values":201,
+ "largest_tie_share":0.2234649755,
+ "largest_tie_value":0.0490499337,
+ "top_bin_mean_predicted":0.5251654853,
+ "top_bin_observed":0.4165465552,
+ "top_bin_observed_ci":[
+  0.3540842067,
+  0.4741417755
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "items_with_cleared_invoice":173590.0,
+ "share_corrected":0.121447088,
+ "median_days_corrected":92.8368055556,
+ "median_noncorrection_events_corrected":6.0,
+ "mean_noncorrection_events_corrected":7.1781614648,
+ "median_days_not_corrected":78.1541666667,
+ "median_noncorrection_events_not_corrected":5.0,
+ "mean_noncorrection_events_not_corrected":6.2195163532,
+ "strata":57.0,
+ "corrected_items_in_strata":20702.0,
+ "stratified_median_ratio":1.1754927297,
+ "stratified_extra_noncorrection_events":0.8998749222
+}

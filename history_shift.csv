@@ -1,0 +1,49 @@
+variant,events,rate,activity,feature,ks_train_calib,ks_train_test
+v1 (pre-specified),all,raw,cumulative,vendor_hist_n,0.26869553209880115,0.42013238324251506
+v1 (pre-specified),all,raw,cumulative,creator_hist_n,0.41413053973793823,0.5541581911609941
+v1 (pre-specified),all,raw,cumulative,vendor_hist_rate,0.26602975782146865,0.2612909114568832
+v1 (pre-specified),all,raw,cumulative,creator_hist_rate,0.28430585301553224,0.30640060027958566
+v1 (pre-specified),all,raw,cumulative,log_value,0.019117210885359337,0.021283010044965356
+v1 (pre-specified),all,raw,cumulative,n_prefix_events,0.010221047666733263,0.36433730188922464
+v1 + 30-day activity,all,raw,window30,vendor_hist_n,0.12626962262546249,0.07028730108568104
+v1 + 30-day activity,all,raw,window30,creator_hist_n,0.1684242794447009,0.08207763803369494
+v1 + 30-day activity,all,raw,window30,vendor_hist_rate,0.26602975782146865,0.2612909114568832
+v1 + 30-day activity,all,raw,window30,creator_hist_rate,0.28430585301553224,0.30640060027958566
+v1 + 30-day activity,all,raw,window30,log_value,0.019117210885359337,0.021283010044965356
+v1 + 30-day activity,all,raw,window30,n_prefix_events,0.010221047666733263,0.36433730188922464
+v1 + maturity rates,all,maturity,cumulative,vendor_hist_n,0.26869553209880115,0.42013238324251506
+v1 + maturity rates,all,maturity,cumulative,creator_hist_n,0.41413053973793823,0.5541581911609941
+v1 + maturity rates,all,maturity,cumulative,vendor_hist_rate,0.057676295511470486,0.14085943806871082
+v1 + maturity rates,all,maturity,cumulative,creator_hist_rate,0.08548940863182425,0.18156736519994987
+v1 + maturity rates,all,maturity,cumulative,log_value,0.019117210885359337,0.021283010044965356
+v1 + maturity rates,all,maturity,cumulative,n_prefix_events,0.010221047666733263,0.36433730188922464
+v1 + event filter,horizon,raw,cumulative,vendor_hist_n,0.26869553209880115,0.42013238324251506
+v1 + event filter,horizon,raw,cumulative,creator_hist_n,0.41413053973793823,0.5541581911609941
+v1 + event filter,horizon,raw,cumulative,vendor_hist_rate,0.2660573939049176,0.2211259504075902
+v1 + event filter,horizon,raw,cumulative,creator_hist_rate,0.28002681907551036,0.2563238663261856
+v1 + event filter,horizon,raw,cumulative,log_value,0.019117210885359337,0.021283010044965356
+v1 + event filter,horizon,raw,cumulative,n_prefix_events,0.010221047666733263,0.36433730188922464
+v1 + maturity rates + 30-day activity,all,maturity,window30,vendor_hist_n,0.12626962262546249,0.07028730108568104
+v1 + maturity rates + 30-day activity,all,maturity,window30,creator_hist_n,0.1684242794447009,0.08207763803369494
+v1 + maturity rates + 30-day activity,all,maturity,window30,vendor_hist_rate,0.057676295511470486,0.14085943806871082
+v1 + maturity rates + 30-day activity,all,maturity,window30,creator_hist_rate,0.08548940863182425,0.18156736519994987
+v1 + maturity rates + 30-day activity,all,maturity,window30,log_value,0.019117210885359337,0.021283010044965356
+v1 + maturity rates + 30-day activity,all,maturity,window30,n_prefix_events,0.010221047666733263,0.36433730188922464
+v1 + event filter + 30-day activity,horizon,raw,window30,vendor_hist_n,0.12626962262546249,0.07028730108568104
+v1 + event filter + 30-day activity,horizon,raw,window30,creator_hist_n,0.1684242794447009,0.08207763803369494
+v1 + event filter + 30-day activity,horizon,raw,window30,vendor_hist_rate,0.2660573939049176,0.2211259504075902
+v1 + event filter + 30-day activity,horizon,raw,window30,creator_hist_rate,0.28002681907551036,0.2563238663261856
+v1 + event filter + 30-day activity,horizon,raw,window30,log_value,0.019117210885359337,0.021283010044965356
+v1 + event filter + 30-day activity,horizon,raw,window30,n_prefix_events,0.010221047666733263,0.36433730188922464
+v1 + event filter + maturity rates,horizon,maturity,cumulative,vendor_hist_n,0.26869553209880115,0.42013238324251506
+v1 + event filter + maturity rates,horizon,maturity,cumulative,creator_hist_n,0.41413053973793823,0.5541581911609941
+v1 + event filter + maturity rates,horizon,maturity,cumulative,vendor_hist_rate,0.061680322773806646,0.1618429290161562
+v1 + event filter + maturity rates,horizon,maturity,cumulative,creator_hist_rate,0.09241529250783781,0.23135583559457185
+v1 + event filter + maturity rates,horizon,maturity,cumulative,log_value,0.019117210885359337,0.021283010044965356
+v1 + event filter + maturity rates,horizon,maturity,cumulative,n_prefix_events,0.010221047666733263,0.36433730188922464
+v2 (main),horizon,maturity,window30,vendor_hist_n,0.12626962262546249,0.07028730108568104
+v2 (main),horizon,maturity,window30,creator_hist_n,0.1684242794447009,0.08207763803369494
+v2 (main),horizon,maturity,window30,vendor_hist_rate,0.061680322773806646,0.1618429290161562
+v2 (main),horizon,maturity,window30,creator_hist_rate,0.09241529250783781,0.23135583559457185
+v2 (main),horizon,maturity,window30,log_value,0.019117210885359337,0.021283010044965356
+v2 (main),horizon,maturity,window30,n_prefix_events,0.010221047666733263,0.36433730188922464
